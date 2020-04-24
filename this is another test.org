@@ -6,4 +6,4 @@
 
 
 [[https://github.com]]
-[[../framework/benchmarks.py]]
+[[file:../framework/benchmarks.py]]
